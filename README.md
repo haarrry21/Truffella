@@ -31,6 +31,43 @@ Truffella is a bakery and dessert ordering web application. Browse a dessert cat
 - Profile pages for personal information, login and security, orders, payments, and vouchers.
 - Backend signup, login, and authenticated profile endpoints.
 
+## Screenshots / UI Preview
+
+| About Us | Blog Story |
+| --- | --- |
+| <img src="./screenshots/about-us.png" alt="About Us page" width="420"> | <img src="./screenshots/blog-story.png" alt="Blog story page" width="420"> |
+| *Our bakery and story* | *A featured dessert story* |
+
+| Blog | Shopping Cart |
+| --- | --- |
+| <img src="./screenshots/blog.png" alt="Blog page" width="420"> | <img src="./screenshots/cart.png" alt="Shopping cart page" width="420"> |
+| *Latest stories and recipes* | *Cart and order summary* |
+
+| Contact | Orders (Dark Mode) |
+| --- | --- |
+| <img src="./screenshots/contact-form.png" alt="Contact form page" width="420"> | <img src="./screenshots/darkmode-myorders.png" alt="Orders page in dark mode" width="420"> |
+| *Contact form and bakery details* | *Order tracking and history* |
+
+| Payments (Dark Mode) | Vouchers (Dark Mode) |
+| --- | --- |
+| <img src="./screenshots/darkmode-mypayments.png" alt="Payments page in dark mode" width="420"> | <img src="./screenshots/darkmode-myvouchers.png" alt="Vouchers page in dark mode" width="420"> |
+| *Payment options and history* | *Rewards and special offers* |
+
+| Personal Info (Dark Mode) | Discover Filters |
+| --- | --- |
+| <img src="./screenshots/darkmode-personalinfo.png" alt="Personal information page in dark mode" width="420"> | <img src="./screenshots/discover-filter.png" alt="Dessert discovery filters" width="420"> |
+| *Personal profile settings* | *Filter desserts by category, price, and rating* |
+
+| Discover Menu | Home Hero |
+| --- | --- |
+| <img src="./screenshots/discover-menu.png" alt="Dessert discovery menu" width="420"> | <img src="./screenshots/home-hero.png" alt="Home page hero section" width="420"> |
+| *Dessert catalog and product cards* | *Welcome hero and featured menu* |
+
+| Home Page | Product Details |
+| --- | --- |
+| <img src="./screenshots/home.png" alt="Truffella home page" width="420"> | <img src="./screenshots/product-summary.png" alt="Product details page" width="420"> |
+| *Truffella storefront* | *Product overview, ingredients, and reviews* |
+
 ## Project Structure
 
 ```text
