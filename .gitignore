@@ -1,0 +1,13 @@
+# Dependencies and generated output
+**/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*

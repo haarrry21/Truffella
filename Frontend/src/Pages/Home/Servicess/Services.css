@@ -1,0 +1,126 @@
+.Services_section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 50px 20px 70px;
+  background: #fbebe8;
+}
+
+.Services_section h3 {
+  margin: 0;
+  font-size: 36px;
+  color: #251a1a;
+  text-align: center;
+}
+
+.Services_section small {
+  display: block;
+  text-align: center;
+  font-size: 52px;
+  font-family: 'italianno', cursive;
+  color: #b65d58;
+  font-weight: 600;
+  margin: 0;
+}
+
+.Services_cards_wrapper {
+  width: 100%;
+  max-width: 1220px;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 4px 20px;
+  scrollbar-width: thin;
+  scrollbar-color: #d66a7c #f7e6e5;
+}
+
+.Services_cards_wrapper::-webkit-scrollbar {
+  height: 10px;
+}
+
+.Services_cards_wrapper::-webkit-scrollbar-track {
+  background: #f7e6e5;
+  border-radius: 999px;
+}
+
+.Services_cards_wrapper::-webkit-scrollbar-thumb {
+  background: #d66a7c;
+  border-radius: 999px;
+}
+
+.Services_cards {
+  flex: 0 0 280px;
+  background: #fff;
+  border-radius: 24px;
+  padding: 26px 20px 22px;
+  box-shadow: 0 18px 35px rgba(111, 67, 72, 0.08);
+  text-align: center;
+}
+
+.icon_box {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fff3ef, #f9dfe2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon_box i {
+  font-size: 52px;
+  color: #c75d6d;
+}
+
+.Services_cards h1 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: #251a1a;
+}
+
+.Services_cards p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #5c4a49;
+}
+
+@media (max-width: 768px) {
+  .Services_section h3 {
+    font-size: 30px;
+  }
+
+  .Services_section small {
+    font-size: 42px;
+  }
+
+  .Services_cards {
+    flex-basis: 240px;
+    padding: 20px 16px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Services_section {
+    padding: 42px 14px 54px;
+  }
+
+  .Services_cards {
+    flex-basis: 210px;
+  }
+
+  .icon_box {
+    width: 92px;
+    height: 92px;
+  }
+
+  .icon_box i {
+    font-size: 42px;
+  }
+
+  .Services_cards h1 {
+    font-size: 20px;
+  }
+}

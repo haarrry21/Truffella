@@ -1,0 +1,185 @@
+.aboutPage{
+    min-height:700px;
+    padding:130px 20px 90px;
+    background:#fff8f4;
+    color:#2b1d1d
+}
+
+.aboutHero,
+.aboutStory,
+.aboutValues{
+    width:min(1100px,100%);
+    margin:0 auto
+}
+
+.aboutHero{
+    display:grid;
+    grid-template-columns:1fr .85fr;
+    align-items:center;
+    gap:70px
+}.aboutEyebrow{
+    margin:0 0 10px;
+    color:#d66a7c;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1.68px;
+    text-transform:uppercase
+}
+
+.aboutHero h1{
+    margin:0;
+    font-family:'Playfair Display',serif;
+    font-size:78px;
+    line-height:1.02
+}
+
+.aboutHero p:not(.aboutEyebrow),
+.aboutStory p:not(.aboutEyebrow),
+.valueGrid p{
+    color:#6d5d58;
+    line-height:1.8
+}
+
+.aboutHero p:not(.aboutEyebrow){
+    max-width:560px;
+    margin-top:24px;
+    font-size:17px
+}
+
+.aboutHero img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    border-radius:48% 48% 12px 12px;
+    box-shadow:20px 20px 0 #f2ced0;
+    transform:rotate(2deg)
+}
+
+.aboutStory{
+    display:grid;
+    grid-template-columns:.85fr 1fr;
+    align-items:center;gap:80px;
+    margin-top:130px
+}
+
+.aboutStoryImage{
+    height:440px;
+    overflow:hidden;
+    border-radius:12px 48% 12px 12px
+}
+
+.aboutStoryImage img{
+    width:100%;
+    height:100%;
+    object-fit:cover
+}
+
+.aboutStory h2,
+.aboutValues h2{
+    margin:0;font-family:'Playfair Display',serif;
+    font-size:52px;
+    line-height:1.1
+}
+
+.aboutStory p:not(.aboutEyebrow){
+    margin-top:20px
+}
+
+.aboutStats{
+    display:flex;
+    gap:34px;
+    margin-top:28px
+}
+
+.aboutStats div{
+    display:grid;gap:4px
+}
+
+.aboutStats strong{
+    color:#a14e65;
+    font-family:'Playfair Display',serif;
+    font-size:28px
+}
+
+.aboutStats span{
+    color:#987976;
+    font-size:12px
+}
+
+.aboutValues{
+    margin-top:130px;
+    text-align:center
+}
+
+.valueGrid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);gap:20px;
+    margin-top:32px
+}
+
+.valueGrid article{
+    padding:28px 20px;
+    border-top:1px solid #e8d2ce
+}
+
+.valueGrid i{
+    color:#d66a7c;
+    font-size:30px
+}
+
+.valueGrid h3{
+    margin:15px 0 0;
+    font-family:'Playfair Display',serif;
+    font-size:24px
+}
+
+.valueGrid p{
+    margin:8px 0 0
+}
+
+.aboutButton{
+    display:inline-flex;
+    gap:9px;
+    align-items:center;
+    margin-top:26px;
+    padding:14px 22px;
+    border-radius:999px;
+    background:#d66a7c;
+    color:#fff;
+    text-decoration:none;
+    font-weight:700
+}
+
+@media(max-width:760px){
+    .aboutPage{
+        padding:100px 12px 56px
+    }
+    .aboutHero,
+    .aboutStory{
+        grid-template-columns:1fr;
+        gap:40px
+    }
+    .aboutHero h1{font-size:44px}
+    .aboutStory h2,
+    .aboutValues h2{font-size:34px}
+    .aboutHero img{
+        height:340px
+    }
+    .aboutStory{
+        margin-top:84px
+    }
+    .aboutStoryImage{
+        height:330px
+    }
+    .aboutValues{
+        margin-top:84px
+    }
+    .valueGrid{
+        grid-template-columns:1fr;
+        gap:0
+    }
+    .aboutStats{
+        gap:20px;
+        flex-wrap:wrap
+    }
+}

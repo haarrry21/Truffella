@@ -1,0 +1,216 @@
+body.darkTheme {
+	color-scheme: dark;
+	--dark-canvas: #18151a;
+	--dark-page: #211d23;
+	--dark-surface: #2b252e;
+	--dark-raised: #352c38;
+	--dark-input: #201c24;
+	--dark-border: #4d404e;
+	--dark-text: #f5edf1;
+	--dark-muted: #c5b7c2;
+	--dark-accent: #f0a0b3;
+	--dark-action: #a83d60;
+	--dark-action-hover: #c45172;
+	--dark-gold: #e9c982;
+	background: var(--dark-canvas);
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(
+	.aboutPage,
+	.blogPage,
+	.previewPage,
+	.contactPage,
+	.discoverPage,
+	.cartPage,
+	.paymentPage,
+	.productInfoPage,
+	#Heroslider,
+	.Cards_wrapper,
+	.Categories,
+	.Services_section,
+	.Testimonials_section
+) {
+	background-color: var(--dark-page);
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(
+	.productInfoCard,
+	.ingredientsSection,
+	.reviewsSection,
+	.product_card,
+	.slider_arrow,
+	.testimonial_arrow,
+	.cartItems,
+	.cartSummary,
+	.emptyCart,
+	.paymentForm,
+	.paymentSummary,
+	.paymentSuccess,
+	.contactForm,
+	.postComposer,
+	.livePreview,
+	.storyArticle,
+	.blogCard,
+	.preview_panel,
+	.Services_cards,
+	.Testimonial_card,
+	.Slides,
+	.blogCardMedia span,
+	.mediaThumb button,
+	.searchToolbar,
+	.filterDropdown
+) {
+	border-color: var(--dark-border);
+	background-color: var(--dark-surface);
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(
+	.aboutPage,
+	.blogPage,
+	.previewPage,
+	.contactPage,
+	.cartPage,
+	.paymentPage,
+	.productInfoPage,
+	#Heroslider,
+	.Cards_wrapper,
+	.Categories,
+	.Services_section,
+	.Testimonials_section
+) :is(h1, h2, h3, h4, strong) {
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(
+	.aboutPage,
+	.blogPage,
+	.previewPage,
+	.contactPage,
+	.cartPage,
+	.paymentPage,
+	.productInfoPage,
+	#Heroslider,
+	.Cards_wrapper,
+	.Categories,
+	.Services_section,
+	.Testimonials_section
+) :is(p, small, label, li, .sectionHeading > span, .cartSummary > div, .paymentItem span) {
+	color: var(--dark-muted);
+}
+
+body.darkTheme :is(
+	.aboutEyebrow,
+	.blogEyebrow,
+	.previewEyebrow,
+	.contactEyebrow,
+	.cartEyebrow,
+	.paymentEyebrow,
+	.sectionEyebrow,
+	.productInfoTag,
+	.productPrice,
+	.cartItemInfo > p,
+	.blogCardBody a,
+	.previewBack,
+	.Category_name,
+	.preview_text span,
+	.icon_box i
+) {
+	color: var(--dark-accent) !important;
+}
+
+body.darkTheme :is(
+	.productRating,
+	.reviewScore,
+	.reviewItemTop span,
+	.stars,
+	.rating_badge,
+	.paymentMethod i
+) {
+	color: var(--dark-gold);
+}
+
+body.darkTheme :is(
+	.cartItems,
+	.cartSummary,
+	.paymentForm,
+	.paymentSummary,
+	.paymentSuccess,
+	.contactForm,
+	.postComposer,
+	.searchToolbar,
+	.filterDropdown
+) :is(input, textarea, select) {
+	border-color: var(--dark-border);
+	background-color: var(--dark-input);
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(
+	.aboutButton,
+	.backLink,
+	.blogPrimaryButton,
+	.publishButton,
+	.cartAction,
+	.paymentButton,
+	.contactForm button,
+	.productAddToCart,
+	.filterButton,
+	.order_button
+) {
+	background-color: var(--dark-action);
+	color: #fff;
+}
+
+body.darkTheme :is(
+	.aboutButton,
+	.backLink,
+	.blogPrimaryButton,
+	.publishButton,
+	.cartAction,
+	.paymentButton,
+	.contactForm button,
+	.productAddToCart,
+	.filterButton,
+	.order_button
+):is(:hover, :focus-visible) {
+	background-color: var(--dark-action-hover);
+	color: #fff;
+}
+
+body.darkTheme :is(
+	.productInfoImageWrap,
+	.blogCardMedia,
+	.mediaThumb,
+	.livePreviewMedia,
+	.uploadArea,
+	.icon_box,
+	.quantitySelector button,
+	.Category_scroller::-webkit-scrollbar-track,
+	.Services_cards_wrapper::-webkit-scrollbar-track
+) {
+	background: var(--dark-raised);
+}
+
+body.darkTheme .navbarScroll {
+	background-color: var(--dark-surface);
+}
+
+body.darkTheme .menuList {
+	background-color: transparent;
+}
+
+body.darkTheme .menuList li a {
+	color: var(--dark-text);
+}
+
+body.darkTheme :is(input, textarea, select):focus-visible {
+	outline-color: var(--dark-accent);
+}
+
+body.darkTheme ::selection {
+	background: var(--dark-action);
+	color: #fff;
+}
