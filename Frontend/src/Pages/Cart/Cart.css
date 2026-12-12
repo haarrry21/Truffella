@@ -237,58 +237,80 @@
 
     .cartItem {
         grid-template-columns: 76px minmax(0, 1fr);
+        align-items: start;
         gap: 12px;
-        height:auto;
-        overflow:visible;
+        height: auto;
+        overflow: visible;
     }
 
     .cartItem img {
         width: 76px;
         height: 76px;
+        grid-column: 1;
+        grid-row: 1;
     }
 
     .cartItemTotal {
         grid-column: 2;
         grid-row: 1;
+        align-self: start;
+        justify-self: end;
+        margin-top: 0;
         font-size: 14px;
     }
 
     .cartItem h2 {
-        padding-right: 42px;
+        max-width: calc(100% - 58px);
         font-size: 16px;
     }
 
     .cartItemInfo {
         grid-column: 2;
+        grid-row: 1;
         min-width: 0;
     }
 
     .cartItemControls {
         grid-column: 2;
         display: flex;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
         gap: 12px;
         width: 100%;
         overflow: visible;
-
     }
 
     .quantitySelector {
-        grid-column: 2;
-        display:inline-flex;
+        flex: 0 0 92px;
+        display: inline-flex;
         align-items: center;
-        width: max-content;
+        justify-content: space-between;
+        width: 92px;
+        max-width: 92px;
         border-radius: 999px;
-        overflow: visible;
+        overflow: hidden;
         visibility: visible;
         opacity: 1;
     }
 
     .quantitySelector button {
+        flex: 0 0 30px;
         min-width: 30px;
         height: 30px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
+        line-height: 1;
+        padding: 0;
+    }
+
+    .quantitySelector span {
+        flex: 0 0 30px;
+        min-width: 30px;
+        line-height: 30px;
+    }
+
+    .removeButton {
+        flex: 0 0 auto;
+        white-space: nowrap;
     }
 }

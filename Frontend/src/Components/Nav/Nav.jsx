@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import './Nav.css';
 import { useCart } from '../../Pages/Cart/CartContext'
 
@@ -7,6 +7,7 @@ import { useCart } from '../../Pages/Cart/CartContext'
 const Nav = ({ onBookClick }) => {
   const { cartCount } = useCart()
   const navigate = useNavigate()
+  const { pathname } = useLocation()
   const menu = useRef(null);
   const navbar = useRef(null);
   const profileMenu = useRef(null);
@@ -16,6 +17,10 @@ const Nav = ({ onBookClick }) => {
   const menuHandler = () => {
     menu.current?.classList.toggle('showNav');
   };
+
+  useEffect(() => {
+    menu.current?.classList.remove('showNav')
+  }, [pathname])
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,7 +66,7 @@ const Nav = ({ onBookClick }) => {
         <Link to="/">Truffella</Link>
       </div>
 
-      <ul className="menuList" ref={menu}>
+      <ul className="menuList" ref={menu} onClick={() => menu.current?.classList.remove('showNav')}>
         <li><Link to="/">Home</Link></li>
         <li><Link to="/discover">Discover</Link></li>
         <li><Link to="/blog">Blog</Link></li>

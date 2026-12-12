@@ -2,6 +2,7 @@ import React from 'react'
 import { Route, Routes } from 'react-router-dom'
 import Nav from './Components/Nav/Nav'
 import Footer from './Components/Footer/Footer'
+import ScrollToTop from './Components/ScrollToTop'
 import Home from './Pages/Home/Home'
 import Discover from './Pages/Discover/Discover'
 import ProductInfo from './Pages/ProductInfo/ProductInfo'
@@ -21,6 +22,7 @@ import MyVouchers from './Pages/Profile/MyVouchers'
 const App = () => {
   return (
     <CartProvider>
+      <ScrollToTop />
       <div>
         <Nav />
         <Routes>
