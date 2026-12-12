@@ -95,4 +95,9 @@
   .Footer {
     padding-top: 46px;
   }
+
+  .Footer_links,
+  .Footer_contact {
+    font-size: 6px;
+  }
 }

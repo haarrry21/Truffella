@@ -328,6 +328,7 @@ body.darkTheme .logoutAction {
     font-weight: 500;
     font-family: 'Playfair', serif;
     text-decoration: none;
+    list-style: none;
 }
 
 .bars {
@@ -376,6 +377,8 @@ body.darkTheme .logoutAction {
 
     .showNav {
         left: 0;
+        transform: translateX(0);
+        visibility: visible;
     }
 }
 
@@ -383,6 +386,21 @@ body.darkTheme .logoutAction {
     .navWrapper {
         padding: 0 8px;
         height: 70px;
+    }
+    .menuList {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        list-style: none;
+        transform: translateX(-100%);
+        visibility: hidden;
+        transition: transform 0.3s ease, visibility 0.3s ease;
+    }
+    .menuList.showNav {
+        transform: translateX(0);
+        visibility: visible;
+       
     }
     .logo a {
         font-size: 40px;

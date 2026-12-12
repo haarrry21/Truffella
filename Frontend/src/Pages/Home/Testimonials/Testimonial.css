@@ -131,6 +131,10 @@
     grid-template-columns: 1fr;
   }
 
+  .Testimonials_cards_wrapper .Testimonial_card:nth-child(n + 2) {
+    display: none;
+  }
+
   .Testimonials_section h3 {
     font-size: 30px;
   }
